@@ -1,0 +1,121 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "valleyDeepL"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.25
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Auto Align to hub"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.5
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Stop Align to hub"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.1
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Shooters on"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 0.75
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Run deck"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 2.0
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "On Jiggle Lift arm"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Ball Collect toggle"
+          }
+        },
+        {
+          "type": "wait",
+          "data": {
+            "waitTime": 1.0
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Off Jiggle Lift arm"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Ball Collect toggle"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Turn off deck"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Shooters off"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "valleyDeep2L"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "tech valley",
+  "choreoAuto": false
+}

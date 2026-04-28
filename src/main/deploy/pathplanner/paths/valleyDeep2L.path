@@ -1,0 +1,127 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 13.652,
+        "y": 1.951
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 14.06563336419371,
+        "y": 1.497461619998663
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 13.652,
+        "y": 0.7534943820224713
+      },
+      "prevControl": {
+        "x": 13.910932601623584,
+        "y": 1.4893416191793705
+      },
+      "nextControl": {
+        "x": 13.517562065083712,
+        "y": 0.37144213229827944
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 10.71927927927928,
+        "y": 0.6
+      },
+      "prevControl": {
+        "x": 12.389063502092995,
+        "y": 0.7531714157573308
+      },
+      "nextControl": {
+        "x": 10.169272418807214,
+        "y": 0.5495471760100886
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 9.059258202567758,
+        "y": 1.1949643366619125
+      },
+      "prevControl": {
+        "x": 9.262107400081588,
+        "y": 0.9573678037742925
+      },
+      "nextControl": {
+        "x": 8.75087243600155,
+        "y": 1.5561754719587417
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 8.87811697574893,
+        "y": 3.0322539229671905
+      },
+      "prevControl": {
+        "x": 8.939723911105647,
+        "y": 2.621496988324632
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1,
+      "rotationDegrees": -2.5113632671630812
+    },
+    {
+      "waypointRelativePos": 2,
+      "rotationDegrees": 0.5729386976834139
+    },
+    {
+      "waypointRelativePos": 3,
+      "rotationDegrees": -90.36767591855948
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Ball Collect toggle",
+      "waypointRelativePos": 0.32,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "Ball Collect toggle"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 2.0,
+    "maxAcceleration": 2.5,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "tech valley",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 130.2265240124958
+  },
+  "useDefaultConstraints": true
+}
